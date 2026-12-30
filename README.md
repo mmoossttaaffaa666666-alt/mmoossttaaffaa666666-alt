@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Mostafa 👋
 
-<!--
-**mmoossttaaffaa666666-alt/mmoossttaaffaa666666-alt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at the Faculty of Computers and Information, Cairo University.
 
-Here are some ideas to get you started:
+## About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 **Computer Science** — Faculty of Computers and Information, Cairo University
+- 📍 Based in Cairo, Egypt
+
+## Contact
+
+- 📧 **Email:** [mmoossttaaffaa666666-alt@gmail.com](mailto:mmoossttaaffaa666666-alt@gmail.com)
+- 🔗 **LinkedIn:** *coming soon*
+- 🐦 **X:** *coming soon*
+
+---
+
+*This profile is under construction — skills, projects, and links will be added soon.*
