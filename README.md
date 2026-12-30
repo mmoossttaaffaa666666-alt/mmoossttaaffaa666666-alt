@@ -9,7 +9,7 @@ Computer Science student at the Faculty of Computers and Information, Cairo Univ
 
 ## Contact
 
-- 📧 **Email:** [mmoossttaaffaa666666-alt@gmail.com](mailto:mmoossttaaffaa666666-alt@gmail.com)
+- 📧 **Email:** [mmoossttaaffaa666666@gmail.com](mailto:mmoossttaaffaa666666@gmail.com)
 - 🔗 **LinkedIn:** *coming soon*
 - 🐦 **X:** *coming soon*
 
